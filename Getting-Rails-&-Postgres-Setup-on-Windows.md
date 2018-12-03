@@ -1,7 +1,7 @@
 ## Rails
 Ruby on Rails has always been a stack that's pretty easy to get going on Mac OS/Linux, but Windows has always been a little more finicky to get going. Here's some resources to help get your stack setup.
 
-Here's a great resource to walk you through the process:
+Here's a great resource to walk you through the process:  
 https://gorails.com/setup/windows/10
 
 The guide will help you:
